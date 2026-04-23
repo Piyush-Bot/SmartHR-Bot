@@ -9,3 +9,6 @@ credentials.json
 # .NET build output
 **/bin/
 **/obj/
+
+# Secrets
+media-service/appsettings.json
