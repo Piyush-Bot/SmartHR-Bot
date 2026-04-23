@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FFMpegCore" Version="5.1.0" />
+    <PackageReference Include="Microsoft.Graph" Version="5.103.0" />
+    <PackageReference Include="Microsoft.Graph.Communications.Calls" Version="1.2.0.15690" />
+    <PackageReference Include="Microsoft.Graph.Communications.Calls.Media" Version="1.2.0.15690" />
+    <PackageReference Include="Microsoft.Graph.Communications.Client" Version="1.2.0.15690" />
+    <PackageReference Include="Microsoft.Graph.Communications.Common" Version="1.2.0.15690" />
+    <PackageReference Include="Microsoft.Identity.Client" Version="4.83.3" />
+  </ItemGroup>
+
+  <!--
+    Microsoft.Skype.Bots.Media ships native DLLs (NativeMedia.dll, RtmPal.dll, etc.)
+    under src/net8.0/ in the NuGet cache, but the package build\net8.0 folder is empty
+    so MSBuild never copies them automatically. We copy them explicitly here so they
+    land next to the output assembly and the OS can load them at runtime.
+  -->
+  <ItemGroup>
+    <None Include="$(NuGetPackageRoot)microsoft.skype.bots.media\1.31.0.225-preview\src\net8.0\*.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>%(Filename)%(Extension)</Link>
+      <Visible>false</Visible>
+    </None>
+  </ItemGroup>
+
+</Project>

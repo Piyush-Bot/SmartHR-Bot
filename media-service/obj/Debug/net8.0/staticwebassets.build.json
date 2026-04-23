@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "XaTvALiE/DzTqd1r2kH5ZIz4EQuf1BrMdf51LBEzhuA=",
+  "Source": "media-service",
+  "BasePath": "_content/media-service",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

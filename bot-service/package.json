@@ -1,0 +1,43 @@
+{
+    "name": "LLM-bot",
+    "version": "1.0.0",
+    "description": "AI assistant for interview scheduling and HR support in Microsoft Teams.",
+    "author": "Generated using Microsoft Bot Builder Yeoman generator v4.22.1",
+    "license": "MIT",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node ./src/index.js",
+        "watch": "nodemon ./src/index.js",
+        "lint": "eslint .",
+        "setup:oauth": "node ./scripts/setup-oauth-token.js",
+        "setup:graph": "node ./scripts/setup-graph-token.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "engines": {
+        "node": ">=16 <=18"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com"
+    },
+    "dependencies": {
+        "@azure/identity": "^4.10.1",
+        "@microsoft/microsoft-graph-client": "^3.0.7",
+        "axios": "^1.13.6",
+        "botbuilder": "^4.23.3",
+        "dotenv": "~8.2.0",
+        "googleapis": "^171.4.0",
+        "isomorphic-fetch": "^3.0.0",
+        "node-cron": "^4.2.1",
+        "restify": "^11.1.0"
+    },
+    "devDependencies": {
+        "eslint": "^7.0.0",
+        "eslint-config-standard": "^14.1.1",
+        "eslint-plugin-import": "^2.20.2",
+        "eslint-plugin-node": "^11.1.0",
+        "eslint-plugin-promise": "^4.2.1",
+        "eslint-plugin-standard": "^4.0.1",
+        "nodemon": "^2.0.4"
+    }
+}
