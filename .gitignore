@@ -1,14 +1,44 @@
-node_modules
-lib
-.env
+# ========================
+# Node.js
+# ========================
+node_modules/
 package-lock.json
-data/
-bot-service/scripts/token.json
+lib/
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
 credentials.json
+**/token.json
 
-# .NET build output
-**/bin/
-**/obj/
+# ========================
+# Bot Service – Runtime Data
+# ========================
+bot-service/data/
 
-# Secrets
+# ========================
+# .NET Build Artifacts
+# ========================
+media-service/bin/
+media-service/obj/
+
+# ========================
+# Media Service – Runtime & Cache
+# ========================
+media-service/recordings/
+media-service/ecs-cache/
+
+# ========================
+# Media Service – App Secrets
+# ========================
 media-service/appsettings.json
+
+# ========================
+# OS & IDE
+# ========================
+.DS_Store
+Thumbs.db
+.vs/
+*.user
