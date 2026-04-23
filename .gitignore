@@ -5,3 +5,7 @@ package-lock.json
 data/
 bot-service/scripts/token.json
 credentials.json
+
+# .NET build output
+**/bin/
+**/obj/
